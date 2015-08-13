@@ -1,0 +1,1 @@
+Voices (Konzertplan) ist eine Extension für TYPO3 6.2., erstellt mit Extbase und Fluid, die auf einer Kundenseite versteckt mit TYPO3 6.1. bereits läuft.   
